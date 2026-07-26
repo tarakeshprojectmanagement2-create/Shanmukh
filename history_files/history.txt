@@ -1,0 +1,1008 @@
+   67  clear
+   68  cat > student.txt
+   69  cat student.txt
+   70  clear
+   71  cat > student.txt
+   72  cat student.txt
+   73  cat >> student.txt
+   74  cat student.txt
+   75  clear
+   76  echo "Linux Adminstration" > source.txt
+   77  cat source.txt > destination.txt
+   78  cat destination.txt
+   79  echo "Oracle" > fileA.txt
+   80  echo "Linux" > fileB.txt
+   81  cat fileA.txt fileB.txt > combined.txt
+   82  cat combined.txt
+   83  cat > numbers.txt
+   84  cat -n numbers.txt
+   85  cat > fruits.txt
+   86  cat -b fruits.txt
+   87  clear
+   88  cat -E fruits.txt
+   89  printf "Oracle\Linux\Rhel\n" > tab.txt
+   90  cat -T tab.txt
+   91  cat -A tab.txt
+   92  cat > blank.txt
+   93  cat -s blank.txt
+   94  clear
+   95  cat /etc/hosts
+   96  su - oracle
+   97  clear
+   98  ls -l
+   99  touch file1.txt
+  100  echo "Peddi movie is Biggest Block Bustor in India cinema History" > file1.txt
+  101  cat file1.txt
+  102  clear
+  103  touch file1 file2 file3
+  104  touch file1.txt file2.sh file3.log
+  105  ls
+  106  ls -l
+  107  clear
+  108  su - oracle
+  109  clear
+  110  datetimectl
+  111  timedatectl
+  112  clear
+  113  date
+  114  clear
+  115  mkdir project
+  116  ls
+  117  ls -ld project
+  118  mkdir dir1 dir2 dir3
+  119  ls -l
+  120  clear
+  121  mkdir /tmp/mybackup
+  122  ls /tmp
+  123  mkdir linux
+  124  pwd
+  125  mkdir oracle/data/files
+  126  clear
+  127  mkdir -p oracle/data/files
+  128  tree oracle
+  129  mkdir -p backup/2026/july/week1
+  130  tree backup
+  131  mkdir -v training
+  132  mkdir -v 'training'
+  133  clear
+  134  mkdir -v "training"
+  135  mkdir - v "trainingstart"
+  136  tree training
+  137  tree trainingstart
+  138  mkdir -v dir1 dir2 dir3
+  139  clear
+  140  mkdir -v dir4 dir5 dir 6
+  141  clear
+  142  mkdir -m 777 public
+  143  ls public
+  144  ls -ld public
+  145  mkdir tarak
+  146  ls -ld tarak
+  147  mkdir - v tarak1
+  148  mkdir -v tarak10
+  149  mkdir -m 777 tarak10
+  150  mkdir -m 777 tarak11
+  151  ls -ld tarak11
+  152  mkdir -m 700 tarak12
+  153  ls -ld tarak12
+  154  clear
+  155  mkdir /backup/oracle/rman
+  156  mkdir -p /backup/oracle/rman
+  157  clear
+  158  tree /backup
+  159  mkdir -p /backup/rman
+  160  mkdir -p /backup/archive
+  161  mkdir -p /datapump
+  162  mkdir -p /u01/dpump
+  163  mkdir -p /backup/alartlogs
+  164  mkdir -p /home/oracle/scripts
+  165  su - oracle
+  166  mkdir /oracle
+  167  mkdir abc/xyz
+  168  mkdir -p abc/xyz
+  169  clear
+  170  mkdir test
+  171  mkdir -p test
+  172  mkdir a b c
+  173  mkdir -p /dev/project/develop
+  174  mkdir -p /oracle/backup
+  175  mkdir -m 777 website
+  176  mkdir -v training
+  177  mkdir -v trainingperiod
+  178  mkdir -v 'trainingperiod'
+  179  mkdir -v "trainingperods"
+  180  clear
+  181  cp --help
+  182  clear
+  183  man cp
+  184  clear
+  185  ls -l
+  186  clear
+  187  ls
+  188  touch filetext{1..5}.txt
+  189  ls
+  190  mkdir testfilesdata
+  191  mv filetext{1..5}.txt testfilesdata
+  192  ls textfilesdata
+  193  cd testfilesdata
+  194  ls
+  195  cat testfilesdata
+  196  cat filetext1
+  197  cat filetext1.txt
+  198  clear
+  199  ehho "Shanmukh is good boy" > filetext1.txt
+  200  echo "Shanmukh is Good Boy" > filetext1.txt
+  201  cat filetext1.txt
+  202  cp filetext1.txt filetext2.txt
+  203  cp filetext1.txt filetext6.txt
+  204  cat filetext1.txt filetext6.txt
+  205  mv filetext1.txt filetext7.txt
+  206  cat filetext1.txt
+  207  cat filetext7.txt
+  208  clear
+  209  ls
+  210  mkdir testfiles
+  211  mkdir testfilesnew
+  212  mv filetext{1..3} testfilesnew
+  213  mv filetext{1..3}.txt testfilesnew
+  214  clear
+  215  ls
+  216  touch filetest{1..3}.sh 
+  217  ls
+  218  mv filetest{1..2}.sh testfilesnew
+  219  ls -ld testfilesnew
+  220  clar
+  221  clear
+  222  man rmdir
+  223  rmdir --help
+  224  clear
+  225  mkdir testdir
+  226  mkdir emptydir
+  227  mkdir projecttest
+  228  ls
+  229  cd projecttest
+  230  mkdir testdir1
+  231  mkdir emptydir1
+  232  mkdir projecttest1
+  233  ls
+  234  rmdir emptydir1
+  235  ls
+  236  mkdir linuxtest1
+  237  rmdir linuxtest1
+  238  ls
+  239  mkdir dir{1..5}
+  240  ls
+  241  rmdir dir{1..5}
+  242  ls
+  243  clear
+  244  mkdir databasetest1
+  245  ls
+  246  touch databasetest1/users.txt
+  247  rmdir databasetest1
+  248  ls databasetest1
+  249  rm databasetest1/users.txt
+  250  ls databasetest1
+  251  rmdir databasetest1
+  252  ls
+  253  mkdir -p oracletest1/admintest1/scriptstest1
+  254  ls
+  255  tree oracletest1
+  256  rmdir oracletest1/admintest1/scriptstest1
+  257  tree oracletest1
+  258  rmdir oracletest1/admintest1
+  259  rmdir oracletest1
+  260  ls
+  261  clear
+  262  mkdir -p backuptest1/julytest/weektest1
+  263  ls
+  264  rmdir -p backuptest1/julytest1/weektest1
+  265  ls
+  266  rmdir -p backuptest1/julytest/weektest1
+  267  ls
+  268  clear
+  269  mkdir sampletest1
+  270  rmdir -v sampletest1
+  271  ls
+  272  clear
+  273  mkdir doctest1
+  274  touch doctest1/filetest1
+  275  ls
+  276  rmdir --ignore-fail-on-non-empty
+  277  rmdir --ignore-fail-on-non-empty doctest1
+  278  ls
+  279  mkdir /u01test/apptest/oracletest/temp_backuptest
+  280  mkdir /u01/app/oracle/temp_backup
+  281  ls /u01/app/oracle
+  282  mkdir /u01/app/test/temp_backup
+  283  mkdir /u01/app/oracle/temp_test
+  284  ls /u01/app/oracle
+  285  rmdir /u01/app/oracle/temp_test
+  286  ls /u01/app/oracle
+  287  ls /u01/app/oracle/temp_test
+  288  ls /u01/app/oracle/temp_backup
+  289  clear
+  290  mkdir logs/january
+  291  cd
+  292  mkdir logs/january
+  293  clear
+  294  cd projecttest1
+  295  cd projecttest
+  296  clear
+  297  ls
+  298  mkdir -p logs/january
+  299  ls
+  300  rmdir logs/january
+  301  ls
+  302  rmdir logs
+  303  ls
+  304  clear
+  305  ls 
+  306  ls doctest1
+  307  rmdir doctest1
+  308  rm -r doctest1
+  309  ls
+  310  clear
+  311  mkdir trainingtest
+  312  mkdir training/oracletest
+  313  clear
+  314  mkdir trainingtest/oracletest
+  315  mkdir trainingtest/linuxtest
+  316  ls trainingtest
+  317  rmdir trainingtest/oracletest
+  318  rmdir trainingtest/linuxtest
+  319  ls
+  320  ls trainingtest
+  321  rmdir trainingtest
+  322  ls
+  323  clear
+  324  man rm
+  325  rm --help
+  326  clear
+  327  mkdir test
+  328  clear
+  329  cd test
+  330  ls
+  331  mkdir rm_practice
+  332  cd rm_practice
+  333  touch file{1..5}
+  334  ls
+  335  rm file1
+  336  ls
+  337  touch file{6..10}
+  338  ls
+  339  rm file2 file2 file3
+  340  ls
+  341  clear
+  342  ls
+  343  rm file4 file5
+  344  ls
+  345  echo "Basix linux classess" > file10
+  346  cat file10
+  347  rm file10
+  348  ls
+  349  mkdir dir{1..3}
+  350  ls
+  351  rm dir1
+  352  ls
+  353  rm *
+  354  ls
+  355  clear
+  356  rmdir dir1
+  357  ls
+  358  touch a.txt b.txt c.log d.log report.txt
+  359  ls
+  360  rm *.txt
+  361  ls
+  362  mddir testfiles
+  363  mkdir testfiles
+  364  ls
+  365  rm testfiles
+  366  rm -r testfiles
+  367  ls
+  368  clear
+  369  tree
+  370  clear
+  371  mkdir projecttest
+  372  cd projcttest
+  373  clear
+  374  cd projecttest
+  375  touch test1 test2
+  376  ls
+  377  mkdir backuptest
+  378  mkdir backuptest/file1
+  379  ls
+  380  cd..
+  381  cd ..
+  382  tree
+  383  rm -r projecttest
+  384  tree
+  385  clear
+  386  ls
+  387  ls
+  388  cd test
+  389  ls
+  390  cd rm_practice
+  391  touch "Today is Sunday" > newtest.txt
+  392  ls
+  393  mv newtest.txt dir2
+  394  ls
+  395  cat newtest.txt
+  396  clear
+  397  ls
+  398  rm "Today is Sunday"
+  399  ls
+  400  clear
+  401  ls
+  402  touch testfile.txt
+  403  ls
+  404  touch "Today is Sunday" > testfile.txt
+  405  ls
+  406  cat testfile.txt
+  407  rm "Today is Sunday"
+  408  clear
+  409  ls
+  410  echo "Every come to Office Tomorrow onwards" > testfile.txt
+  411  cat testfile.txt
+  412  ls
+  413  cd ..
+  414  rm -rf rm_practice
+  415  ls
+  416  clear
+  417  systemctl status sshd
+  418  systemctl status sshd.service
+  419  clar
+  420  clear
+  421  vi /etc/ssh/sshd_config
+  422  systemctl restart sshd
+  423  sshd -t
+  424  tail -50 /var/log/secure
+  425  clear
+  426  systemctl status NetworkManager
+  427  systemctl status network
+  428  journalctl -u NetworkManager -n 50
+  429  clear
+  430  grep -E "TCPKeepAlive|ClientAlive" /etc/ssh/sshd_config
+  431  vi /etc/ssh/sshd_config
+  432  sshd -t
+  433  systemctl restart sshd
+  434  systemctl status sshd
+  435  grep -E "TCPKeepAlive|ClientAlive" /etc/ssh/sshd_config
+  436  clear
+  437  cat /etc/ssh/sshd_config
+  438  clear
+  439  sshd -t
+  440  systemctl restart sshd
+  441  tail -f /var/log/secure
+  442  clear
+  443  ls
+  444  cd test
+  445  clear
+  446  ls
+  447  touch a b c
+  448  ls
+  449  rm -i a b c
+  450  ls
+  451  clear
+  452  touch test1 test2
+  453  ls
+  454  rm -v test1 test2
+  455  clear
+  456  mkdir testdatafiles
+  457  ls
+  458  touch file{1..5}.txt
+  459  ls
+  460  mv file{1..3}.txt testdatafils
+  461  mv file{1..3}.txt testdatafiles
+  462  cd testdatafiles
+  463  ls
+  464  echo "Good Morning to All 
+  465  have a nice Day" > file1.txt
+  466  cat file1.txt
+  467  cd ..
+  468  rm -rv testdatafiles
+  469  ls
+  470  clear
+  471  touch sample
+  472  ls sample
+  473  ls -l
+  474  clear
+  475  ls
+  476  cd test
+  477  clear
+  478  ls
+  479  touch f{1..5}
+  480  ls
+  481  rm f1
+  482  rm f*
+  483  ls
+  484  cat > file3
+  485  cat file3
+  486  touch file4
+  487  ls
+  488  mkdir testsample
+  489  ls
+  490  clear
+  491  ls -l
+  492  rm -rvf file3
+  493  rm -rvf testsample
+  494  ls
+  495  mkdir testfiles
+  496  ls
+  497  rm -rvf*
+  498  rm -rvf *
+  499  ls
+  500  clear
+  501  cd ..
+  502  cd /dev
+  503  ls
+  504  ls -l
+  505  clear
+  506  grep -E "TCPKeepAlive|ClientAlive" /etc/ssh/sshd_config
+  507  clear
+  508  file
+  509  clear
+  510  ls -l
+  511  clear
+  512  ls
+  513  file file1
+  514  file tarak
+  515  file V839960-01.zip
+  516  clear
+  517  file /etc/passwd
+  518  ls
+  519  file test.txt
+  520  which file
+  521  file --version
+  522  cat test.txt
+  523  cd test
+  524  clear
+  525  mkdir testfiles
+  526  touch file{1..5}.txt
+  527  echo "Linux classes Begin from tomorrow onwards" > file1.txt
+  528  file file1.txt
+  529  file file2.txt
+  530  mkdir backupdata.sh
+  531  vi backupdata.sh
+  532  cat backupdata.sh
+  533  ls -ld backupdata.sh
+  534  ls -l backupdata.sh
+  535  rmdir backupdata.sh
+  536  vi backupdata.sh
+  537  cat backupdata.sh
+  538  file backupdata.sh
+  539  file /bin/ls
+  540  clear
+  541  file $ORACLE_HOME/bin/sqlplus
+  542  cd ..
+  543  clear
+  544  file $ORACLE_HOME/bin/sqlplus
+  545  clear
+  546  su oracle
+  547  clear
+  548  su oracle
+  549  su - oracle
+  550  file image.png
+  551  clear
+  552  ls
+  553  file report.pdf
+  554  cd test
+  555  touch image.png
+  556  ls
+  557  touch report.pdf
+  558  file report.pdf
+  559  file image.png
+  560  clear
+  561  clear
+  562  file /u01/app/oracle/oradata/orcl/system01.dbf
+  563  file $ORACLE_HOME/bin/sqlplus
+  564  clear
+  565  file /bin/ls
+  566  file $ORACLE_HOME/bin/sqlplus
+  567  su - oracle
+  568  clear
+  569  cd test
+  570  ls
+  571  mkdir newtest
+  572  cd newtest
+  573  ls
+  574  echo "working on oracle database" > file1.txt
+  575  cat file1.txt
+  576  ls -li file1.txt
+  577  ln file1.txt file2.txt
+  578  ls -li
+  579  cat file2.txt
+  580  echo "oracle12c is best version" > file2.txt
+  581  cat file1.txt
+  582  cat file2.txt
+  583  cat file1.txt file2.txt
+  584  ls -l
+  585  clear
+  586  ls -l
+  587  rm file1.txt
+  588  ls -l
+  589  clear
+  590  ls -l
+  591  cd test
+  592  clear
+  593  ls 
+  594  cd newtest
+  595  echo "Oracle linux practice" > Oraginaldata.txt
+  596  ln -s Oraginaldata.txt Shortcutsdata.txt
+  597  ls
+  598  ls -l
+  599  cat Shortcutdata.txt
+  600  cat Shortcutsdata.txt
+  601  clear
+  602  ls
+  603  clear
+  604  mkdir /shoftlink_demo
+  605  cd /shoftlink_demo
+  606  touch file1.txt
+  607  ls
+  608  echo "Practicing Linux commands step by step" > file1.txt
+  609  cat file1.txt
+  610  ln -s file1.txt file2.txt
+  611  cat file2.txt
+  612  cat file1.txt file2.txt
+  613  ls -l
+  614  echo "Linux Administraction" > file1.txt
+  615  cat file1.txt
+  616  cat file2.txt
+  617  vi file2.txt
+  618  cat file2.txt
+  619  cat file1.txt
+  620  ln -s file1.txt file2.txt
+  621  grep -E "TCPKeepAlive|ClientAlive" /etc/ssh/sshd_config
+  622  sshd -t
+  623  systemctl restart sshd
+  624  clear
+  625  cd /shoftlink_demo
+  626  ls
+  627  rm file1.txt
+  628  ls
+  629  cat file2.txt
+  630  ls -l
+  631  find .xtype 1
+  632  find . -xtype l
+  633  mkdir oraclefiles
+  634  ln -s oraclefiles dbfiles
+  635  ls -l
+  636  touch file1.txt
+  637  ls -l
+  638  cat file1.txt
+  639  cat file2.txt
+  640  echo "Practice makes man perfect" > file1.txt
+  641  cat file2.txt
+  642  clear
+  643  ls -l
+  644  clear
+  645  ls
+  646  cd /shoftlink_demo
+  647  ls
+  648  cd dbfiles
+  649  clear
+  650  mkdir /u01/application/oracle/production/files
+  651  touch /u01/application/oracle/production/files
+  652  clear
+  653  mkdir u01/app/oracle/production
+  654  clear
+  655  mkdir /u01/app/oracle/production/dbfiles
+  656  clear
+  657  mkdir /u01/app/oracle/production
+  658  ls
+  659  ls -l
+  660  ls -ld /u01/app/oracle/production
+  661  ln -s /u01/app/oracle/production oracledbfiles
+  662  cd oracledbfiles
+  663  pwd
+  664  tree oracledbfiles
+  665  clear
+  666  ls
+  667  mkdir backup.sh
+  668  cd backup.sh
+  669  ln -s backup.sh backupfile.sh
+  670  cd backupfile.sh
+  671  cd ..
+  672  ls
+  673  cd backupfile.sh
+  674  cat backupfile.sh
+  675  cd backup.sh
+  676  ls
+  677  cat backupfile.sh
+  678  cat backup.sh
+  679  ls
+  680  clear
+  681  mkdir databackup.sh 
+  682  ln -s databackup.sh newdatabackup.sh
+  683  cat newdatabackup.sh
+  684  ls -ld newdatabackup.sh
+  685  file link
+  686  clear
+  687  touch newfiledata.txt
+  688  echo "India win match aganist England" >newfiledata.txt
+  689  ln -s newfiledata.txt myfiledata.txt
+  690  cat myfiledata.txt
+  691  ls -ld myfiledata.txt
+  692  unlink myfiledata.txt
+  693  ls -ld myfiledata.txt
+  694  clear
+  695  ls
+  696  mkdir dailybase_test
+  697  cd dailybase_test
+  698  ls
+  699  clear
+  700  echo "Practice makes man perfect" > test.txt
+  701  gvim test.txt
+  702  cd ..
+  703  clear
+  704  gvim ghanita.txt
+  705  echo $DISPLAY
+  706  grep -i X11Forwarding /etc/ssh/sshd_config
+  707  rpm -q xorg-x11-xauth
+  708  systemctl restart sshd
+  709  echo $DISPLAY
+  710  echo $SSH_CONNECTION
+  711  clear
+  712  who
+  713  tty
+  714  hostname
+  715  ps -ef | grep -E "X|gdm|gnome"
+  716  systemctl get-default
+  717  clear
+  718  which gvim
+  719  ls
+  720  gvim pawan.txt
+  721  echo $DISPLAY
+  722  echo $XAUTHORITY
+  723  export DISPLAY=:0
+  724  echo $DISPLAY
+  725  gvim chiranjeevi.txt
+  726  clear
+  727  vi /etc/profile
+  728  vi ~/.bash_profile
+  729  source ~/.bash_profile
+  730  which gvim
+  731  vim --version
+  732  clear
+  733  yum list installed | grep gvim
+  734  yum install vim-X11
+  735  which gvim
+  736  gvim --version
+  737  clear
+  738  gvim
+  739  echo $DISPLAY
+  740  gvim test.txt
+  741  cat test.txt
+  742  ls
+  743  gvim shanmukh.sh
+  744  chmod +x shanmukh.sh
+  745  ./shanmukh.sh
+  746  clear
+  747  su - oracle
+  748  source /etc/profile
+  749  gvim pawan.txt
+  750  clear
+  751  which vi
+  752  vi --version
+  753  clear
+  754  ls
+  755  cd test
+  756  ls
+  757  vi employee.txt
+  758  cat employee.txt
+  759  vi employee.txt
+  760  cat employee.txt
+  761  vi customer.sh
+  762  chmod +x customer.sh
+  763  ./customer.sh
+  764  clear
+  765  vi /ect/hosts
+  766  cd ..
+  767  vi /etc/hosts
+  768  cd test
+  769  clear
+  770  cd test
+  771  cd ..
+  772  clear
+  773  cd test
+  774  which vim
+  775  vim --version
+  776  clear
+  777  ls
+  778  touch employee2.txt
+  779  ls
+  780  vim employee2.txt
+  781  cat employee2.txt
+  782  clear
+  783  su - oracle
+  784  clear
+  785  wc -l /root/testxcelfiles/employee6.csv
+  786  wc -l /root/testxcelfiles/employee6
+  787  clear
+  788  wc -l /root/testexcelfiles/employee6.csv
+  789  head -5 /root/testexcelfiles/employee6.csv
+  790  clear
+  791  file /root/testexcelfiles/employee6.csv
+  792  cp /root/testexcelfiles/employee6.csv /home/oracle/load/
+  793  chown oracle:oinstall /home/oracle/load/employee6.csv
+  794  chmod 644 /home/oracle/load/employee6.csv
+  795  vi /home/oracle/load/employee.ctl
+  796  su - oracle
+  797  su - oracle
+  798  wc -l /root/employee5.csv
+  799  head -5 /root/employee5.csv
+  800  file /root/employee5.csv
+  801  clear
+  802  cp /root/employee5.csv /home/oracle/load/
+  803  chown oracle:oinstall /home/oracle/load/employee5.csv
+  804  chmod 644 /home/oracle/load/employee5.csv
+  805  vi /home/oracle/load/employee.ctl
+  806  su - oracle
+  807  wc -l /root/employee1.csv
+  808  cp /root/employee1.csv /home/oracle/load/
+  809  chown oracle:oinstall /home/oracle/load/employee1.csv
+  810  chmod 644 /home/oracle/load/employee1.csv
+  811  ls -l /home/oracle/load/employee1.csv
+  812  vi /home/oracle/load/employee.ctl
+  813  sqlldr c##test/test control=/home/oracle/load/employee.ctl log=/home/oracle/load/employee.log bad=/home/oracle/load/employee.bad direct=true rows=50000
+  814  clear
+  815  su - oracle
+  816  chown -R oracle:oinstall /home/oracle/load
+  817  chmod -R 775 /home/oracle/load
+  818  ls -ld /home/oracle/load
+  819  su - oracle
+  820  cd /home/oracle/load
+  821  sqlldr c##test/test control=employee.ctl log=employee.log bad=employee.bad direct=true rows=50000
+  822  clear
+  823  su - oracle
+  824  cd /home/oracle/load
+  825  vi employee.ctl
+  826  su - oracle
+  827  clear
+  828  mkdir -p /home/oracle/load
+  829  mv "/root/excel files data/employee.csv" /home/oracle/load/
+  830  chown oracle:oinstall /home/oracle/load/employee.csv
+  831  chmod 644 /home/oracle/load/employee.csv
+  832  ls -l /home/oracle/load
+  833  su - oracle
+  834  clear
+  835  cat /etc/redhat-release
+  836  ping -c 4 google.com
+  837  ip addr
+  838  ip link
+  839  route -n
+  840  ping -c 4 10.112.96.163
+  841  ip neigh
+  842  ping 10.112.96.163
+  843  ping 10.112.96.1
+  844  ping 10.112.96.162
+  845  ping 10.112.96.161
+  846  ping 10.112.96.165
+  847  ping 10.112.96.170
+  848  10.112.96.90
+  849  ping 10.112.96.90
+  850  10.112.96.91
+  851  ping 10.112.96.91
+  852  ping 10.112.96.0
+  853  ping 10.112.96.1
+  854  ping 10.112.96.112
+  855  ping 10.112.96.100
+  856  ping 10.112.96.162
+  857  nmtui
+  858  systemctl restart NetworkManager
+  859  systemctl restart network
+  860  ping 10.112.96.162
+  861  clear
+  862  ping -c 4 google.com
+  863  git --version
+  864  clear
+  865  yum install git -y
+  866  git --version
+  867  git config --global user.name "Tarakesh Reddy"
+  868  git config --global user.email "tarakeshprojectmanagement2@gmail.com"
+  869  git config --list
+  870  ssh -V
+  871  ssh-keygen -t rsa -b 4096 -C "tarakeshprojectmanagement2@gmail.com"
+  872  cat /root/.ssh/id_rsa.pub
+  873  ssh -T git@github.com
+  874  cat ~/.ssh/id_rsa.pub
+  875  clear
+  876  ssh oracle@<linux-ip>
+  877  clear
+  878  git --version
+  879  ls -la ~/.ssh
+  880  cat ~/.ssh/id_rsa.pub
+  881  [root@oracle12 ~]# ssh -T git@github.com
+  882  ssh -T git@github.com
+  883  git config --global user.name "tarakeshprojectmanagement2-create"
+  884  git config --global user.email "tarakeshprojectmanagement2@gmail.com"
+  885  git config --list
+  886  cd /root
+  887  mkdir oracle-scripts
+  888  cd oracle-scripts
+  889  pwd
+  890  git init
+  891  ls -la
+  892  vi backup.sh
+  893  chmod +x backup.sh
+  894  git status
+  895  git add backup.sh
+  896  git status
+  897  git commit -m "Added Oracle RMAN backup script"
+  898  git log --oneline
+  899  git remote add origin git@github.com:tarakeshprojectmanagement2-create/<repository-name>.git
+  900  git remote add origin git@github.com:tarakeshprojectmanagement2-create/oracle-linux-scripts.git
+  901  git remote -v
+  902  git status
+  903  git log --oneline
+  904  git branch -M main
+  905  git branch
+  906  git push -u origin main
+  907  ssh -V
+  908  ssh-keygen -t ed25519 -C "tarakeshprojectmanagement2@gmail.com"
+  909  clear
+  910  cat /etc/redhat-release
+  911  ssh-keygen -t ecdsa -b 521 -C "tarakeshprojectmanagement2@gmail.com"
+  912  ls -l ~/.ssh
+  913  cat ~/.ssh/id_ecdsa.pub
+  914  vi ~/.ssh/config
+  915  chmod 600 ~/.ssh/config
+  916  ssh -T git@github.com
+  917  git push -u origin main
+  918  cat ~/.ssh/id_ecdsa.pub
+  919  ssh -i ~/.ssh/id_ecdsa -T git@github.com
+  920  vi ~/.ssh/config
+  921  chmod 600 ~/.ssh/config
+  922  ssh -T git@github.com
+  923  git push -u origin main
+  924  git status
+  925  git push -u origin main
+  926  git status
+  927  git ls-tree -r main --name-only
+  928  cd /root/oracle-scripts
+  929  cp /path/to/new_script.sh .
+  930  git add new_script.sh
+  931  git commit -m "Added Oracle listener monitoring script"
+  932  git push
+  933  main -> origin/main
+  934  git push
+  935  su-
+  936  su - root
+  937  ls -lh /root/ORACLE_NOTES.txt
+  938  cd /root/oracle-scripts
+  939  cp /root/ORACLE_NOTES.txt .
+  940  ls -lh
+  941  git status
+  942  git add ORACLE_NOTES.txt
+  943  git status
+  944  git commit -m "Added Oracle database notes documentation"
+  945  git push
+  946  git ls-tree -r main --name-only
+  947  git remote -v
+  948  cd /root/oracle-scripts
+  949  git add .
+  950  git commit -m "Updated Oracle scripts and notes"
+  951  git push
+  952  git config --global --list
+  953  git config --global user.name "tarakeshprojectmanagement2-create"
+  954  git config --global user.email "tarakeshprojectmanagement2@gmail.com"
+  955  git config --global --list
+  956  vi /root/oracle-scripts/git_upload.sh
+  957  chmod +x /root/oracle-scripts/git_upload.sh
+  958  /root/oracle-scripts/git_upload.sh
+  959  vi /etc/systemd/system/git-upload.service
+  960  vi /etc/systemd/system/git-upload.timer
+  961  systemctl daemon-reload
+  962  systemctl enable git-upload.timer
+  963  systemctl start git-upload.timer
+  964  systemctl status git-upload.timer
+  965  systemctl list-timers
+  966  systemctl --version
+  967  ls -l /root/oracle-scripts/git_upload.sh
+  968  /root/oracle-scripts/git_upload.sh
+  969  cd /root/oracle-scripts
+  970  git status
+  971  crontab -e
+  972  crontab -l
+  973  systemctl status crond
+  974  systemctl enable crond
+  975  systemctl start crond
+  976  tail -50 /var/log/git_upload.log
+  977  crontab -l
+  978  systemctl status crond
+  979  /root/oracle-scripts/git_upload.sh >> /var/log/git_upload.log 2>&1
+  980  ls -lh /var/log/git_upload.log
+  981  cat /var/log/git_upload.log
+  982  tail -50 /var/log/cron
+  983  ls -lh /root/Tarakesh/LINUX_NOTE.txt
+  984  /root/Tarakesh/LINUX_NOTES.txt
+  985  cat /root/Tarakesh/LINUX_NOTES.txt
+  986  less /root/Tarakesh/LINUX_NOTES.txt
+  987  clear
+  988  ls -lh /root/Tarakesh/LINUX_NOTES.txt
+  989  /root/oracle-scripts
+  990  cd /root/oracle-scripts
+  991  pwd
+  992  ls -lh
+  993  cp /root/Tarakesh/LINUX_NOTES.txt .
+  994  ls -lh
+  995  git status
+  996  git add LINUX_NOTES.txt
+  997  git commit -m "Added Linux notes documentation"
+  998  git push
+  999  git ls-tree -r main --name-only
+ 1000  su - root
+ 1001  clear
+ 1002  cd test
+ 1003  cat > practice.txt <<EOF
+Oracle Database
+Oracle Linux
+Linux Admin
+Oracle DBA
+SQL Developer
+oracle RAC
+EOF
+
+ 1004  cat practice.txt
+ 1005  grep -color Oracle practice.txt
+ 1006  grep --color Oracle practice.txt
+ 1007  clear
+ 1008  cat file9.txt >
+ 1009  clear
+ 1010  cat file9.txt
+ 1011  cat file9.txt>
+ 1012  clear
+ 1013  ls
+ 1014  cat abc >
+ 1015  cat abc > 
+ 1016  clear
+ 1017  ls
+ 1018  cat file10.txt > 
+ 1019  clear
+ 1020  cat > file9.txt
+ 1021  cat file9.txt
+ 1022  clear
+ 1023  ls
+ 1024  cat > xyz
+ 1025  grep hello xyz
+ 1026  grep -i hello xyz
+ 1027  cat > xyz
+ 1028  cat hello xyz
+ 1029  grep hello xyz
+ 1030  grep -i hello xyz
+ 1031  clear
+ 1032  ls -l | grep ^b
+ 1033  cd ..
+ 1034  ls -l | grep ^B
+ 1035  ls -l | grep ^b
+ 1036  ls -l
+ 1037  clear
+ 1038  ls
+ 1039  clear
+ 1040  ls -l | grep ^c
+ 1041  cd test
+ 1042  clear
+ 1043  ls -l | grep t$
+ 1044  clear
+ 1045  ls -l | grep^b
+ 1046  ls -l | grep ^b
+ 1047  clear
+ 1048  ls -l | grep sda$
+ 1049  wc -l
+ 1050  wc -l /etc/passwd
+ 1051  wc -c /etc/passwd
+ 1052  less /etc/passwd
+ 1053  clear
+ 1054  head /etc/passwd
+ 1055  head -n4 /etc/passwd
+ 1056  cat /etc/passwd
+ 1057  clear
+ 1058  tail /etc/passwd
+ 1059  tail -n6 /etc/passwd
+ 1060  tail 6 /etc/passwd
+ 1061  clear
+ 1062  history
+ 1063  clear
+ 1064  cat history.txt
+ 1065  touch history.txt
+ 1066  history > history.txt
